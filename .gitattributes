@@ -1,0 +1,11 @@
+* text=auto
+
+# Markdown 文档统一使用 LF，减少跨平台换行差异
+*.md text eol=lf
+
+# 二进制文档不做文本合并
+*.docx binary
+*.doc binary
+*.pdf binary
+*.xlsx binary
+*.pptx binary

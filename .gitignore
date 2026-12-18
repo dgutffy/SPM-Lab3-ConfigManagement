@@ -1,0 +1,24 @@
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+
+# 编辑器与 IDE
+.idea/
+.vscode/
+*.swp
+
+# 构建产物与临时文件
+build/
+dist/
+*.log
+*.tmp
+*.bak
+
+# 本地环境配置与敏感信息
+.env
+.env.*
+*.local
+secrets/
+
+# Office 临时锁文件
+~$*
